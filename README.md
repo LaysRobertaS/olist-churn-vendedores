@@ -87,4 +87,4 @@ A primeira carga, feita pelo assistente de importação do SSMS, gravou os preç
 | `06_atraso_e_avaliacao.sql` | Compara atraso na entrega e nota entre ativos e churn |
 | `07_simulacao_da_campanha.sql` | Monta os grupos da campanha e simula custo e retorno |
 
-Ferramentas: SQL Server 2022 e SSMS. Os gráficos foram feitos em Python (matplotlib) a partir dos resultados das consultas.
+Ferramentas: SQL Server 2022 e SSMS. Os gráficos foram montados a partir dos resultados das consultas.
